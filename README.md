@@ -1,192 +1,146 @@
+<div align="center">
 
-# 👋 Hey there, I'm Laukik Lanke!
+# Laukik Lanke
 
-### 📊 Aspiring Data Analyst | Business Intelligence | Data Engineering | AI & ML Enthusiast
+### Aspiring Data Analyst · Business Intelligence · Data Engineering
 
-![Profile Views](https://komarev.com/ghpvc/?username=llaaukik&label=Profile%20Views&color=0e75b6&style=flat)
+**Microsoft Certified Fabric Analytics Engineer Associate**  
+Final-year Computer Engineering Student | Google Student Ambassador
 
-Welcome to my GitHub profile! 🚀
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_my_work-2563EB?style=for-the-badge)](https://portfolio-5825f2.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laukik-lanke-677829375/)
+[![Email](https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:laukiklanke87@gmail.com)
 
-I'm a Computer Engineering student at Sir Visvesvaraya Institute of Technology, Nashik, passionate about Data Analytics, Business Intelligence, Data Engineering, and Artificial Intelligence.
-
-I enjoy transforming raw data into actionable insights, developing interactive dashboards, and building intelligent, data-driven solutions to solve real-world business problems.
-
-## 💫 About Me
-
-- 🎓 B.E. Computer Engineering | 2023–2027
-- 🏅 Microsoft Certified Fabric Analytics Engineer Associate
-- 🔭 Currently working on Data Analytics, Business Intelligence, and AI-powered projects
-- 🛠️ Skilled in Python, SQL, Power BI, Advanced Excel, and DAX
-- 🌱 Exploring Data Engineering, Microsoft Fabric, AI, and Machine Learning
-- 🌐 Google Student Ambassador
-- 👨‍💻 President — Association of Computer Engineering Students (ACES), SVIT Nashik
-- 🎯 Passionate about solving business problems through data-driven decision-making
-- 🤝 Open to job opportunities, internships, collaborations, and professional networking
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## About Me
 
-### 💻 Programming & Databases
+Hi, I'm Laukik! I'm a final-year B.E. Computer Engineering student at **Sir Visvesvaraya Institute of Technology, Nashik (2023–2027)** with a strong interest in data analytics, business intelligence, data engineering, and artificial intelligence.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+I enjoy working with raw data, understanding business problems, building interactive dashboards, and translating complex information into meaningful insights. I'm developing my expertise in Python, SQL, Power BI, advanced Excel, and Microsoft Fabric through practical projects and continuous learning.
 
-### 📊 Data Analytics & Business Intelligence
+- **Focus:** Data analysis, business reporting, data modelling, and visualization
+- **Currently exploring:** Data engineering, Microsoft Fabric, cloud technologies, and AI/ML
+- **Current project:** Personality Prediction for Employee Hiring Using AI
+- **Community:** Google Student Ambassador, GDG involvement, and student leadership
+- **Open to:** Entry-level opportunities, internships, and technical collaborations in data analytics, BI, and data engineering
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Advanced Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=for-the-badge&logo=microsoft&logoColor=white)
+## Technical Skills
 
-### 📈 Data Processing & Visualization
+### Data Analytics & Business Intelligence
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Data Modelling](https://img.shields.io/badge/Data_Modelling-0078D4?style=for-the-badge)
-![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-00897B?style=for-the-badge)
-![Data Visualization](https://img.shields.io/badge/Data_Visualization-FF6F00?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Advanced Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=flat-square)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power_Query-16825D?style=flat-square)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat-square)
 
-### 🤖 Artificial Intelligence & Machine Learning
+### Programming, Databases & Data Processing
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-8E44AD?style=for-the-badge)
-![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-### ☁️ Cloud & Development Tools
+### AI, Machine Learning & Development
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-475569?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-6366F1?style=flat-square)
+![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 
----
+### Cloud & Development Tools
 
-## 🚀 Featured Projects
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-### 📊 Super Store Sales & Forecasting Dashboard
+**Core competencies:** Data cleaning, data preparation, data modelling, KPI development, dashboard design, business reporting, data visualization, deployment and maintenance.
 
-An interactive Power BI dashboard designed to analyze retail sales, profitability, customer segments, and overall business performance.
+## Featured Projects
 
-**Key Highlights:**
+### 1. [Business Insights 360 — Brick & Mortar E-commerce](https://github.com/llaaukik/Business-360)
 
-- Developed interactive dashboards and KPI cards.
-- Performed data cleaning and transformation using Power Query.
-- Created calculated measures using DAX.
-- Analyzed regional sales, product categories, customer segments, and shipping modes.
+An end-to-end Power BI project analyzing the operational and financial performance of AtliQ Hardwares.
+
+- Integrated Excel/CSV data and SQL databases into unified analytical reports.
+- Built five dashboard views: Finance, Sales, Marketing, Supply Chain, and Executive.
+- Identified key sales trends and top-performing product divisions.
+- Found that Asia-Pacific led net sales at **$125.4M**, while Europe led gross margin at **33.88%** in the project dataset.
+
+**Tools:** Power BI · Excel · SQL
+
+[View repository](https://github.com/llaaukik/Business-360)
+
+### 2. [Super Store Sales & Forecasting Dashboard](https://github.com/llaaukik/Super-Store-Sales-Dashboard)
+
+An interactive retail analytics dashboard designed to evaluate sales, profit, quantity, and business performance.
+
+- Cleaned and transformed data using Power Query.
+- Developed DAX measures and KPI cards.
+- Analyzed product categories, customer segments, regions, payment methods, and shipping modes.
 - Explored monthly sales trends and forecasting.
 
-**Tech Stack:** Power BI | Excel | DAX | Power Query
+**Tools:** Power BI · Excel · DAX · Power Query
 
-🔗 [View Project](https://github.com/llaaukik/Super-Store-Sales-Dashboard)
+[View repository](https://github.com/llaaukik/Super-Store-Sales-Dashboard)
 
----
+### 3. TalentLens AI — AI-Powered Resume Screening & Candidate Matching
 
-### 📈 Business Insights 360 — Brick & Mortar E-commerce
+A recruitment-focused AI application that evaluates resumes against job descriptions and supports structured candidate comparisons.
 
-An end-to-end Business Intelligence project developed to analyze the operational and financial performance of AtliQ Hardwares.
+- Implemented skill matching, candidate scoring, and missing-skill identification.
+- Built an interactive interface with candidate search, filtering, and Plotly visualizations.
+- Designed the application to assist recruiters with evidence-based shortlisting.
 
-**Key Highlights:**
+**Tools:** Python · Streamlit · NLP · Machine Learning · Gemini API · SQLite · Plotly
 
-- Integrated data from Excel, CSV files, and SQL databases.
-- Developed five interactive dashboards:
-  - Finance View
-  - Sales View
-  - Marketing View
-  - Supply Chain View
-  - Executive View
-- Identified top-performing product divisions and regional business trends.
-- Identified Asia-Pacific as the leading region in Net Sales ($125.4M).
-- Identified Europe as the leading region in Gross Margin (33.88%).
+### 4. [Recruitment Intelligence System — Final-Year Project](https://github.com/llaaukik/recruitment-intelligence)
 
-**Tech Stack:** Power BI | Excel | SQL
+An ongoing academic project titled **Personality Prediction for Employee Hiring Using AI**, focused on supporting recruiters with job and candidate management.
 
----
+- Developed recruiter authentication, job management, candidate management, and resume upload functionality.
+- Working toward NLP-based resume analysis, Big Five (OCEAN) personality assessment, job matching, and explainable AI.
+- Designed as decision support, with final hiring decisions remaining with human recruiters.
 
-### 🤖 TalentLens AI — AI-Powered Resume Screening & Candidate Matching
+**Current stack:** React · Vite · Python · FastAPI · SQLAlchemy · SQLite
 
-An AI-powered recruitment application designed to evaluate candidate resumes against job descriptions and support data-driven recruitment decisions.
+[View ongoing project](https://github.com/llaaukik/recruitment-intelligence)
 
-**Key Highlights:**
-
-- Automated resume analysis and skill matching.
-- Implemented candidate scoring and missing-skill identification.
-- Developed an interactive candidate search and filtering interface.
-- Created result visualizations using Plotly.
-- Supported structured candidate comparison and shortlisting.
-
-**Tech Stack:** Python | Streamlit | NLP | Machine Learning | Gemini API | SQLite | Plotly
-
----
-
-## 📜 Professional Certifications
+## Professional Certifications
 
 | Certification | Issuing Organization |
-|---|---|
+| :--- | :--- |
 | Fabric Analytics Engineer Associate | Microsoft |
 | Generative AI Professional | Oracle Cloud Infrastructure |
-| Data Analytics Job Simulation | Deloitte Australia — Forage |
+| Data Analytics Job Simulation | Deloitte Australia via Forage |
 | SQL Beginner to Advanced for Data Professionals | Codebasics |
 
----
+## Leadership & Achievements
 
-## 🏆 Achievements & Leadership
+- **Google Student Ambassador** — Engaging with the student technology community.
+- **Google Developer Groups (GDG)** — Community involvement.
+- **President, Association of Computer Engineering Students (ACES)** — SVIT Nashik.
+- **Smart India Hackathon (College Level)** — Winner; selected for the next round.
+- **Editorial Secretary** — SVIT Nashik.
 
-- 🌟 Google Student Ambassador
-- 🏆 Winner — Smart India Hackathon (College Level)
-- 👨‍💻 President — Association of Computer Engineering Students (ACES), SVIT Nashik
+## What I'm Learning
 
----
-
-## 🎯 Areas of Interest
-
-- Data Analytics & Business Intelligence
-- Data Engineering
-- Microsoft Fabric
-- Data Modelling & Visualization
-- Artificial Intelligence & Machine Learning
-- Business Performance Analytics
-- Technical Content Creation
+I'm continuing to strengthen my skills in data engineering, Microsoft Fabric, AI/ML, and business intelligence. I'm also interested in Tableau and sharing technical knowledge through content on Medium.
 
 ---
 
-## 📊 GitHub Statistics
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=llaaukik&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=llaaukik&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</p>
+**Transforming data into insights. Building solutions that make an impact.**
 
-## 🔥 GitHub Contribution Streak
+[Portfolio](https://portfolio-5825f2.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/laukik-lanke-677829375/) · [GitHub](https://github.com/llaaukik) · [Email](mailto:laukiklanke87@gmail.com)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=llaaukik&theme=tokyonight&hide_border=true" />
-</p>
+Thanks for visiting my profile!
 
-## 📈 Contribution Activity
-
-[![Laukik's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=llaaukik&theme=tokyo-night&hide_border=true)](https://github.com/llaaukik)
-
----
-
-## 🌐 Let's Connect!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laukik-lanke-677829375/)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:laukiklanke87@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/llaaukik)
-
----
-
-<p align="center">
-  <b>Turning Data into Insights. Insights into Impact.</b>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile! Let's connect, collaborate, and build something meaningful together.
-</p>
+</div>
