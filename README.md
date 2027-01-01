@@ -2,7 +2,7 @@
 
 # Hi, I'm Laukik Lanke 👋
 
-### Aspiring AI/ML Engineer | Data Analyst | Data Engineering | Business Intelligence
+### Aspiring Data Analyst | Business Intelligence | Data Engineering | AI/ML Engineer 
 
 **Microsoft Certified Fabric Analytics Engineer Associate**
 
