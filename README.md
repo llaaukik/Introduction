@@ -2,7 +2,7 @@
 
 # Laukik Lanke
 
-### Aspiring Data Analyst · Business Intelligence · Data Engineering
+### Aspiring Data Analyst · AI/ML Enginer · Data Engineering
 
 **Microsoft Certified Fabric Analytics Engineer Associate**  
 Final-year Computer Engineering Student | Google Student Ambassador
